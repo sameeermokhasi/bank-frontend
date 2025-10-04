@@ -1,0 +1,68 @@
+.news-ticker {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background: #0b0d11;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  color: #fff;
+}
+
+.ticker-inner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 40px;
+  padding: 0 14px;
+}
+
+.ticker-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 800;
+  color: #ff4040;
+}
+
+.ticker-label .emoji {
+  filter: saturate(1.2);
+}
+
+.label-text {
+  color: #ff4d4d;
+}
+
+.ticker-marquee {
+  position: relative;
+  overflow: hidden;
+  flex: 1;
+}
+
+.marquee-track {
+  display: inline-flex;
+  gap: 28px;
+  white-space: nowrap;
+  will-change: transform;
+  animation: ticker-scroll 30s linear infinite;
+}
+
+.marquee-item {
+  opacity: 0.9;
+}
+
+@keyframes ticker-scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+@media (max-width: 640px) {
+  .ticker-inner { height: 36px; }
+}
+
+
+
+
+
+
+
